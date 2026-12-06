@@ -2,6 +2,7 @@
 IMPLEMENTATION OF THE BACK END OF THE COMPILER 
 # Date :3/12/2026
 # Name: INFANT VIJAY A
+# Reg No: 212225240052
 # Aim :
 To write a program to implement the back end of the compiler.
 # ALGORITHM
@@ -72,7 +73,7 @@ int main() {
 
 ```
 # OUTPUT
-<img width="1477" height="752" alt="image" src="https://github.com/user-attachments/assets/665e7841-8e19-4147-be7d-73e8449d2120" />
+<img width="957" height="1015" alt="image" src="https://github.com/user-attachments/assets/796abfd8-1239-4b8b-8805-1b7faed4c195" />
 
 # Result
 The back end of the compiler is implemented successfully, and the output is verified.
